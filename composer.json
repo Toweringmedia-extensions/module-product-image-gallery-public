@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-product-image-gallery",
+  "description": "Magic Zoom-style product image hover lens built with Alpine.jsFullscreen image viewer with blurred color backdrop, title, and close controlHyva-friendly Magento 2 product gallery replacement without external zoom librariesSupports Magento gallery images, thumbnails, keyboard controls, touch navigation, and product video entries",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/magento-2-product-image-gallery",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/magento-2-product-image-gallery",
+    "source": "https://github.com/Toweringmedia-extensions/module-product-image-gallery"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
